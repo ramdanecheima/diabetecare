@@ -1,10 +1,21 @@
+/* General Design */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    min-height:100vh;
-    display : flex;
-    flex-direction : column;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
     margin: 0;
     background-color: #f4f9f9;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
 }
 
 
@@ -16,6 +27,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
 }
 
 header h1 {
@@ -25,7 +37,9 @@ header h1 {
 nav {
     display: flex;
     justify-content: center;
-    gap: 15px;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -37,12 +51,12 @@ nav a {
     padding: 15px 25px;
     margin: 5px;
     border-radius: 10px;
-    border: solid black 1px
+    border: solid black 1px;
 }
+
 nav a:hover {
     color: white;
-    background-color:#258f86;
-    
+    background-color: #258f86;
 }
 
 
@@ -52,7 +66,7 @@ nav a:hover {
     text-align: center;
     padding: 100px 20px;
     background-color: #87CEEB;
-    border :  border: solid black 1px 
+    border: solid black 1px;
 }
 
 .home h2 {
@@ -68,7 +82,7 @@ nav a:hover {
 
 .button {
     display: inline-block;
-    font-weight:bold;
+    font-weight: bold;
     background-color: white;
     color: black;
     padding: 12px 25px;
@@ -98,12 +112,14 @@ nav a:hover {
     justify-content: center;
     gap: 25px;
     margin-top: 30px;
+    flex-wrap: wrap;
 }
 
 .card {
     background-color: white;
     padding: 25px;
     width: 250px;
+    max-width: 100%;
     border-radius: 12px;
 }
 
@@ -115,29 +131,24 @@ nav a:hover {
 /* Footer */
 
 footer {
-    background-color:#87CEEB;
+    background-color: #87CEEB;
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top : auto;
+    margin-top: auto;
 }
+
+
 /* Blood Sugar Tracker */
 
-body {
-    text-align: center;
-}
-
 h2 {
-    color:  #416783;
+    color: #416783;
     font-size: 30px;
     margin-top: 50px;
 }
 
-}
- p {
-
+p {
     color: #555;
-
 }
 
 
@@ -164,10 +175,12 @@ td {
     text-align: center;
 }
 
+
 /* Input Design */
 
 td input {
     width: 100px;
+    max-width: 100%;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 6px;
@@ -177,8 +190,8 @@ td input {
 td input:focus {
     outline: none;
     border: solid black 1px;
-
 }
+
 
 /* Remove Number Arrows */
 
@@ -193,10 +206,11 @@ input[type=number] {
     -moz-appearance: textfield;
 }
 
+
 /* Buttons */
 
 button {
-    background-color:  #416783;
+    background-color: #416783;
     color: white;
     padding: 12px 25px;
     border: none;
@@ -210,23 +224,12 @@ button:hover {
 }
 
 #message {
-    color:  #416783;
+    color: #416783;
     font-weight: bold;
 }
 
-button {
-    background-color:  #416783;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    margin: 10px;
-}
 
-button:hover {
-    background-color: #258f86;
-}
+/* Print Design */
 
 @media print {
 
@@ -244,7 +247,7 @@ button:hover {
     }
 
     th {
-        background-color:  #416783!important;
+        background-color: #416783 !important;
         color: white !important;
         print-color-adjust: exact;
     }
@@ -254,15 +257,16 @@ button:hover {
         width: 100%;
         color: black;
     }
-        .no-print {
-    display: none !important;
 
-  
-   }
-
+    .no-print {
+        display: none !important;
+    }
 
 }
+
+
 /* Tips Introduction */
+
 .tips-intro {
     text-align: center;
     padding: 30px 20px;
@@ -278,7 +282,8 @@ button:hover {
 }
 
 
-/* Images inside tip cards */
+/* Tip Cards Images */
+
 .tip-card img {
     width: 100%;
     height: 200px;
@@ -289,6 +294,7 @@ button:hover {
 
 
 /* Healthy Plate Section */
+
 .healthy-plate {
     text-align: center;
     padding: 35px 20px;
@@ -305,12 +311,15 @@ button:hover {
 .healthy-plate img {
     width: 80%;
     max-width: 500px;
+    height: 300px;
+    object-fit: cover;
     border-radius: 15px;
     margin-top: 20px;
 }
 
 
 /* Did You Know Section */
+
 .did-you-know {
     text-align: center;
     padding: 30px 20px;
@@ -329,6 +338,7 @@ button:hover {
     background-color: white;
     padding: 20px;
     width: 220px;
+    max-width: 100%;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
     transition: 0.3s;
@@ -344,6 +354,7 @@ button:hover {
 
 
 /* Daily Habits Section */
+
 .daily-habits {
     text-align: center;
     padding: 30px 20px;
@@ -353,6 +364,7 @@ button:hover {
 .habits-list {
     background-color: #f4f9f9;
     max-width: 600px;
+    width: 100%;
     margin: auto;
     padding: 20px;
     border-radius: 15px;
@@ -368,82 +380,26 @@ button:hover {
 
 
 /* Arabic Direction */
+
 html[dir="rtl"] .habits-list p {
     text-align: right;
 }
 
 
-/* Mobile Responsive */
-@media screen and (max-width: 600px) {
-
-    .facts-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .fact-card {
-        width: 85%;
-    }
-
-    .healthy-plate img {
-        width: 100%;
-    }
-
-    .tip-card img {
-        height: 170px;
-    }
-
-}
-
-/* Tips images */
+/* Tips Images */
 
 .daily-habits img,
 .did-you-know img,
 .healthy-choices img {
     width: 80%;
     max-width: 450px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 15px;
-}
-
-
-
-.tip-card img,
-.healthy-plate img,
-.did-you-know img,
-.healthy-choices img,
-.daily-habits img {
-
-    width: 300px;
     height: 300px;
-
     object-fit: cover;
-
     display: block;
     margin: 20px auto;
-
     border-radius: 15px;
 }
 
-
-/* Responsive images for mobile */
-
-@media screen and (max-width: 600px) {
-
-    .tip-card img,
-    .healthy-plate img,
-    .did-you-know img,
-    .healthy-choices img,
-    .daily-habits img {
-
-        width: 90%;
-        height: 250px;
-
-    }
-
-}
 
 /* Contact Introduction */
 
@@ -481,7 +437,7 @@ html[dir="rtl"] .habits-list p {
     padding: 30px;
     border-radius: 15px;
     width: 450px;
-    max-width: 90%;
+    max-width: 100%;
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
 
@@ -513,7 +469,7 @@ html[dir="rtl"] .habits-list p {
 }
 
 .contact-item h4 {
-    color:#1E90FF;
+    color: #1E90FF;
     font-size: 18px;
     margin-bottom: 8px;
 }
@@ -531,38 +487,213 @@ html[dir="rtl"] .contact-info {
 }
 
 
-/* Mobile Responsive */
+/* ================================= */
+/* RESPONSIVE DESIGN - TABLET */
+/* ================================= */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav a {
+        padding: 12px 15px;
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .home {
+        padding: 70px 20px;
+    }
+
+}
+
+
+/* ================================= */
+/* RESPONSIVE DESIGN - MOBILE */
+/* ================================= */
 
 @media screen and (max-width: 600px) {
 
-    .contact-info {
+    body {
         width: 100%;
-        padding: 22px;
-        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    /* Header */
+
+    header {
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+        margin: 10px 0;
+    }
+
+    nav {
+        width: 100%;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 10px 12px;
+        margin: 3px;
+        font-size: 13px;
+    }
+
+
+    /* Home */
+
+    .home {
+        padding: 55px 15px;
+    }
+
+    .home h2 {
+        font-size: 26px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+
+
+    /* Services Cards */
+
+    .services {
+        padding: 30px 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+
+    /* Headings */
+
+    h2 {
+        font-size: 23px;
+        margin-top: 30px;
+    }
+
+
+    /* Tracker Table */
+
+    table {
+        display: block;
+        width: 95%;
+        overflow-x: auto;
+        white-space: nowrap;
+        margin: 20px auto;
+    }
+
+    th {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    td input {
+        width: 75px;
+        padding: 8px;
+    }
+
+
+    /* Buttons */
+
+    button {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+
+    /* Tips */
+
+    .tips-intro {
+        padding: 25px 15px;
+    }
+
+    .tips-intro h2 {
+        font-size: 25px;
+    }
+
+    .healthy-plate,
+    .daily-habits {
+        padding: 25px 15px;
+    }
+
+    .facts-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .fact-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .tip-card img {
+        height: 200px;
+    }
+
+    .healthy-plate img,
+    .daily-habits img,
+    .did-you-know img,
+    .healthy-choices img {
+        width: 95%;
+        height: 230px;
+    }
+
+    .habits-list {
+        padding: 12px;
+    }
+
+
+    /* Contact */
+
+    .contact-intro {
+        padding: 25px 15px;
     }
 
     .contact-intro h2 {
         font-size: 25px;
     }
 
-}
-/* Mobile Responsive */
+    .contact-container {
+        padding: 20px 15px 35px;
+    }
 
-@media screen and (max-width: 600px) {
-
-    body {
+    .contact-info {
         width: 100%;
-        margin: 0;
+        padding: 20px;
     }
 
-    img {
-        max-width: 100%;
-        height: auto;
+    .contact-info h3 {
+        font-size: 21px;
     }
 
-    .container {
-        width: 95%;
-        margin: auto;
+
+    /* Footer */
+
+    footer {
+        padding: 15px 10px;
+        font-size: 13px;
     }
 
 }
