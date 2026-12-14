@@ -7,6 +7,8 @@ let inputs = document.querySelectorAll("#bloodSugarTable input");
 
 let saveBtn = document.getElementById("saveBtn");
 
+let clearBtn = document.getElementById("clearBtn");
+
 let message = document.getElementById("message");
 
 
