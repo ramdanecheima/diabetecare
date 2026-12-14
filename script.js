@@ -41,7 +41,6 @@ saveBtn.addEventListener("click", function() {
 
 });
 
-
 // Clear values
 
 clearBtn.addEventListener("click", function() {
@@ -54,6 +53,16 @@ clearBtn.addEventListener("click", function() {
 
     localStorage.removeItem("sugarValues");
 
-    message.textContent = "Your values have been cleared!";
+    let lang = localStorage.getItem("language") || "en";
+
+    if (lang === "ar") {
+
+        message.textContent = "تم مسح جميع القياسات!";
+
+    } else {
+
+        message.textContent = "Your values have been cleared!";
+
+    }
 
 });
